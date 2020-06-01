@@ -1,11 +1,12 @@
 ## SPA概論
 
-*後で画像貼る*
+![spa](images/spa.png)
 
 ## React vs Vue.js
 ### かつての評価（開発合宿資料より）
 
-*後で画像貼る*
+![React vs Vue](images/reactvsvue.png)
+
 
 ### 2019年2月 ReactHooks GA(React 16.8)
 
