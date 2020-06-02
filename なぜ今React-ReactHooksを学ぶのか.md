@@ -54,3 +54,5 @@
 - ComponentではなくCustom Hooksを提供することによりDOMと完全に疎な形でライブラリを提供できる
     - UIとロジックの分離（基本的な概念だがなかなか実現できなかった）
     - 提供されたHookをどのComponentにmountするかはユーザーの自由なので、ユーザーのComponent構造の自由度を損なわない
+
+![Redux and Hooks](images/reduxandhooks.png)
