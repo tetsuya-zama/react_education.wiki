@@ -29,7 +29,7 @@
 #### ポイント２:　Flux（Redux, Vuex）というデザインパターンの破壊
 
 - SPAの世界ではほぼ常識となっていたFlux
-　　 - Fluxがデザインパターン名
+     - Fluxがデザインパターン名
      - Redux(React)やVuex(Vue.js)はその実装ライブラリ名
 
 - React HooksはそのFluxを「時代遅れ」にする可能性を大いに秘めている
